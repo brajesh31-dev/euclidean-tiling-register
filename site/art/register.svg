@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120">
+<title>Original Euclidean tile study</title><rect width="180" height="120" rx="5" fill="#30392f"/>
+<g stroke="#30392f" stroke-width="1" transform="translate(10 10)">
+<rect width="80" height="80" fill="#789d86"/><rect x="80" width="50" height="50" fill="#e4b47a"/>
+<rect x="80" y="50" width="30" height="30" fill="#bc654b"/>
+<rect x="110" y="50" width="20" height="20" fill="#98adb0"/>
+<rect x="110" y="70" width="10" height="10" fill="#f2e3a2"/>
+<rect x="120" y="70" width="10" height="10" fill="#f2e3a2"/></g>
+<path d="M10 98H140M10 94v8m130-8v8" stroke="#f7edda" fill="none"/>
+<text x="150" y="20" font-family="monospace" font-size="9" fill="#f7edda">01</text>
+<text x="10" y="113" font-family="monospace" font-size="8" fill="#f7edda">DIVIDE / REMAINDER</text></svg>
