@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Euclidean Tiling Register — square decomposition</title>
+<meta name="description" content="Explore integer division as exact square tilings and discover the greatest common divisor.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/euclidean-tiling-register/">
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to tiling bench</a>
+<header><span>EUCLIDEAN / TILING REGISTER</span><span>NUMBER STUDIES · PLATE 01</span></header>
+<main><section class="intro"><div><p class="label">INTEGER GEOMETRY / DIVISION BY REMAINDER</p>
+<h1>One rectangle.<br>Many squares.</h1><p>Watch repeated Euclidean division become actual square regions.
+Change the symbolic integer rectangle and inspect the quotient, remainder, greatest common divisor
+and covered area. This is a mathematical diagram, not physical fabrication.</p></div>
+<img src="./art/register.svg" alt="Original graphic of interlocking symbolic square tiles" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED / AREA REGISTER</p>
+<div class="plots"><figure><figcaption>Applied square decomposition</figcaption>
+<svg id="graph" viewBox="0 0 200 200" role="img" aria-label="Applied square tiling"></svg></figure>
+<figure><figcaption>Draft full decomposition</figcaption>
+<svg id="draft-graph" viewBox="0 0 200 200" role="img" aria-label="Draft square tiling"></svg></figure></div>
+<p id="applied-receipt" class="receipt"></p><p id="draft-receipt" class="receipt draft"></p>
+<label for="step">Show completed division steps <output id="step-label"></output></label>
+<input id="step" type="range" min="0" max="1" step="1" value="1">
+<p id="coverage"></p>
+<p class="label">APPLIED / DIVISION TRACE</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable division trace">
+<table><caption>Integer quotient and remainder of each division</caption>
+<thead><tr><th scope="col">Step</th><th scope="col">Dividend</th><th scope="col">Divisor</th>
+<th scope="col">Quotient</th><th scope="col">Remainder</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>Both diagrams use the same scale. Each colored region is a genuine square. The last square side
+is the greatest common divisor, while the outline always marks the full rectangle.</p></section>
+<aside><p class="label">RECTANGLE CONTROL / DRAFT</p>
+<label for="w">Width (integer units)</label><input id="w" type="number" min="1" max="16" step="1" value="13">
+<label for="h">Height (integer units)</label><input id="h" type="number" min="1" max="16" step="1" value="8">
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study rectangles</h2><div id="presets" class="presets"></div>
+<p>Use positive integers 1 through 16. Move the applied step slider with arrow keys, Home or End.
+Applying a distinct draft starts at the complete tiling. Undo restores the previous rectangle.</p>
+</aside></div>
+<section class="notes"><h2>Read the remainder</h2><p>Reference: <a href="https://math.mit.edu/~dav/euclidC.pdf">MIT mathematics notes on Euclid's algorithm</a>.
+The common divisors of a and b are also the common divisors of b and its division remainder.
+Each division removes q squares of side b; the remaining rectangle has side lengths b and r.
+The process ends at remainder zero.</p></section>
+</main><footer>Independent integer arithmetic · symbolic dimensions · no stored data</footer><script type="module" src="./app.mjs"></script></body></html>
