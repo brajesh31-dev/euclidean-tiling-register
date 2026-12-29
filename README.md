@@ -43,10 +43,14 @@ flowchart TD
 
 ## Run and verify
 
-Serve site directory with a static HTTP server; runtime has no dependencies. Node24 npm test checks all 256 width-height pairs against divisor enumeration, fills individual integer cells independently, verifies exact coverage without overlap, every stage's area and division identity, preset geometry, bounds and transaction history. Hosted browser fixture checks actual SVG square coordinates at 4 widths ×2 motion preferences, native step navigation, orientation, invalid inputs, applied isolation and narrow layout. These are intended gates until actual hosted evidence.
+Serve site directory with a static HTTP server; runtime has no dependencies. Node24 npm test checks all 256 width-height pairs against divisor enumeration, fills individual integer cells independently, verifies exact coverage without overlap, every stage's area and division identity, preset geometry, bounds and transaction history. Hosted browser fixture checks actual SVG square coordinates at 4 widths ×2 motion preferences, native step navigation, orientation, invalid inputs, applied isolation and narrow layout. The initial hosted evidence is recorded below.
 
 ## Sources and boundaries
 
 MIT mathematics [Euclid notes](https://math.mit.edu/~dav/euclidC.pdf) provide the factual integer division and gcd concept. All symbolic examples, source code, artwork and visual design are original. NASA Space Apps Create Your Own Challenge offers broad independent educational inspiration only; no affiliation or challenge entry. No external runtime, stored input, actual physical measurements, personal data, financial or engineering decisions, audio, releases or packages.
 
 [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Notice](NOTICE.md). Public source availability does not grant a distribution license.
+
+## Verified deployment — 29 December 2026
+
+Exact original source commit `96a25f933d42e603b63bef4b6247192c5b85b2e0` passed [Pages verification and deployment](https://github.com/brajesh31-dev/euclidean-tiling-register/actions/runs/52536916452) and [CodeQL](https://github.com/brajesh31-dev/euclidean-tiling-register/actions/runs/52536916440). A separate repeated-subtraction and rectangle difference-grid oracle verified 256 rectangles, 788 stages, 62,270 occupied or unoccupied unit cells and 66,802 comparisons. The actual live 13 × 8 diagram displayed six exact squares, gcd 1, and area steps 0, 64, 89, 98, 102, 104. The 12 × 8 draft remained separate until Apply, then produced gcd 4 and three squares; Undo restored the original. Transposing, invalid width, 7 × 7 and 16 × 1 extremes, native step navigation and Reset were verified. See [testing evidence](docs/TESTING.md).
