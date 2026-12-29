@@ -1,0 +1,16 @@
+name: Tiling or layout discrepancy
+description: Report reproducible symbolic rectangle behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: dimensions
+    attributes:
+      label: Symbolic width and height, division stage, draft or applied
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Expected and observed quotient, remainder, area, browser and viewport
+    validations:
+      required: true
